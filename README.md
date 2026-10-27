@@ -1,6 +1,6 @@
 <div align="center">
 
-# ☕ Faret El Ahwa (فارت القهوة)
+# ☕ Faret El Ahwe (فارت القهوة)
 
 **"A Lebanese party game where the coffee is boiling, the pressure is rising, and nobody wants to be holding the phone when it spills."**
 
