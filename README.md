@@ -15,14 +15,14 @@
 ---
 
 ## 📖 Overview
-**Faret El Ahwa (فارت القهوة)** is a fast-paced Lebanese social party game designed for friends, built to be played on a single phone.
+**Faret El Ahwi (فارت القهوة)** is a fast-paced Lebanese social party game designed for friends, built to be played on a single phone.
 
 Pass the phone around, answer quick challenges in Lebanese Arabic, and try not to be the unlucky person holding it when the coffee finally overflows. As the game progresses, the coffee pot gets hotter, steam starts rising, the phone vibrates more intensely, and the tension keeps building. When the coffee spills... You lose! ☕💥
 
 ---
 
 ## 🏆 Award-Winning Project
-We're proud to announce that **Faret El Ahwa** won **2nd Place** at the **ZAKA FUN Challenge — Lebanon AI Festival 2026**.
+We're proud to announce that **Faret El Ahwi** won **2nd Place** at the **ZAKA FUN Challenge — Lebanon AI Festival 2026**.
 
 * 🥈 **2nd Place Winner**
 * 🎯 Selected among the **Top 12 teams**
@@ -63,13 +63,13 @@ The rules are simple — the chaos is not!
 ---
 
 ## 🌐 Quick Links
-* 🎮 **Live Demo:** [Play Faret El Ahwa](https://2cf577fa.pinme.dev/)
+* 🎮 **Live Demo:** [Play Faret El Ahwi](https://2cf577fa.pinme.dev/)
 * 🎥 **Demo Video:** [Watch the Demo](https://drive.google.com/file/d/1MVLl7zwWLX67itrP0k2c1AulfEQchBak/view)
 
 ---
 
 ## 🛠️ Tech Stack
-Faret El Ahwa was intentionally kept lightweight to focus on gameplay and ship fast:
+Faret El Ahwi was intentionally kept lightweight to focus on gameplay and ship fast:
 
 * **HTML5:** Structure and game interface.
 * **CSS3:** Responsive UI, animations, RTL layout, and visual effects.
@@ -85,7 +85,7 @@ Built with passion by:
 * **Fatimah Fakhih**
 * **Mohammad Mostafa Al Hajjar**
 
-*We built Faret El Ahwa together for the ZAKA FUN Challenge at the Lebanon AI Festival 2026. The goal was simple: take something authentically Lebanese — coffee, friends, and a little chaos — and turn it into a game everyone can instantly enjoy.*
+*We built Faret El Ahwi together for the ZAKA FUN Challenge at the Lebanon AI Festival 2026. The goal was simple: take something authentically Lebanese — coffee, friends, and a little chaos — and turn it into a game everyone can instantly enjoy.*
 
 ---
 
